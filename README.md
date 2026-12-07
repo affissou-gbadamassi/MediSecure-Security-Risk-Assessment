@@ -1,5 +1,5 @@
 # MediSecure Security Risk Assessment
-**Project 6 · Fictional healthcare case study · December 2026**
+**Project  · Fictional healthcare case study · December 2026**
 
 ## Executive summary
 
